@@ -1,0 +1,11 @@
+[package]
+name = "futuuno"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+libc = "0.2.170"
+
+[[bin]]
+name = "libc-cat"
+path = "./src/libc_cat.rs"
