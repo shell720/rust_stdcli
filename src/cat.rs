@@ -27,9 +27,9 @@ fn main() {
 const BUFFER_SIZE:usize = 2048;
 
 unsafe fn do_cat(file_path: &str){
-    let file_pointer = file_path as *const str as *const i8;
+    let file_pointer = file_path as *const str as *const i8; // 生ポインタへの型変換
     let fd: c_int;
-    let mut buf: [char; BUFFER_SIZE] = ['a'; BUFFER_SIZE]; //初期化よく分からず
+    let mut buf: [char; BUFFER_SIZE] = ['a'; BUFFER_SIZE]; //バッファ、初期化よく分からず
     let mut n;
 
     fd = libc::open(file_pointer, O_RDONLY);
