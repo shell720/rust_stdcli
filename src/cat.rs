@@ -1,3 +1,5 @@
+// libcを使ったシステムコールでの操作
+
 use std::{env, os::raw::c_void};
 use std::ffi::c_int;
 use std::process;
