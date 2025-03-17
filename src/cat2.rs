@@ -1,8 +1,6 @@
 use std::env;
-use std::fmt::Error;
-use std::io::{self, BufRead, BufReader};
+use std::io::{BufRead, BufReader};
 use std::fs::File;
-use std::path::Path;
 
 fn main(){
     let args:Vec<String> = env::args().collect();

@@ -1,6 +1,7 @@
+#[warn(unused_imports)]
 use std::env;
 
-fn main(){
+fn main(){    
 }
 
 #[test]
