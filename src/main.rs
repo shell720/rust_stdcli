@@ -1,6 +1,10 @@
 use std::env;
 
 fn main(){
+}
+
+#[test]
+fn args(){
     let args: Vec<String> = env::args().collect();
 
     println!("argc: {}", args.len());

@@ -9,3 +9,11 @@ libc = "0.2.170"
 [[bin]]
 name = "libc-cat"
 path = "./src/libc_cat.rs"
+
+[[bin]]
+name = "library-cat"
+path = "./src/cat2.rs"
+
+[[bin]]
+name = "main"
+path = "./src/main.rs"
