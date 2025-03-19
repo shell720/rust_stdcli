@@ -2,8 +2,10 @@
 name = "futuuno"
 version = "0.1.0"
 edition = "2021"
+"default-run" = "main"
 
 [dependencies]
+clap = { version = "4.5.13", features = ["derive"] }
 libc = "0.2.170"
 
 [[bin]]
@@ -13,6 +15,10 @@ path = "./src/libc_cat.rs"
 [[bin]]
 name = "library-cat"
 path = "./src/cat2.rs"
+
+[[bin]]
+name = "head"
+path = "./src/head.rs"
 
 [[bin]]
 name = "main"

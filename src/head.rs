@@ -1,18 +1,25 @@
-use std::{env, fs::File, io::{self, BufRead, BufReader}, process};
+use std::{fs::File, io::{self, BufRead, BufReader}, process};
+use clap::Parser;
+
+#[derive(Parser, Debug)]
+#[command(about)]
+struct Args{
+    filepath: Vec<String>,
+
+    #[arg(short, long)]
+    nlines: i32,
+}
 
 fn main(){
-    let args:Vec<String> = env::args().collect();
+    let args = Args::parse();
 
-    if args.len() < 2{
-        eprintln!("Useage:{} n ¥n", args[0]);
-        process::exit(1);
-    }
-    let n = args[1].parse().unwrap();
-    if args.len() == 2{
+    //println!("{:?}", args);
+    let n = args.nlines;
+    if args.filepath.len() == 0{
         do_head(BufReader::new(io::stdin()), n);
     } else {
-        for i in 2..args.len(){
-            let file = match File::open(&args[i]){
+        for f in args.filepath {
+            let file = match File::open(&f){
                 Ok(f) => f,
                 Err(why) => panic!("Couldnot open file: {}", why),
             };
