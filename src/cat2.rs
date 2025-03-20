@@ -16,11 +16,13 @@ fn main(){
             Err(reason) => panic!("Cloud not open file :{}", reason),
         };
 
-        let mut buf = String::new();
+        let mut s = String::new();
         let mut reader = BufReader::new(file);
-        while reader.read_line(&mut buf).unwrap() > 0{
-            println!("{}", buf);
-            buf.clear();
+        while reader.read_line(&mut s).unwrap() > 0{
+            print!("{}", s);
+            println!("{:?}", reader);
+            s.clear();
+            //println!("{:?}", reader); bufをclearしても前後の変化はなし
         }
     }
 }
