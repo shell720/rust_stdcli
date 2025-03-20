@@ -43,3 +43,7 @@ path = "./src/symlink.rs"
 [[bin]]
 name = "rm"
 path = "./src/rm.rs"
+
+[[bin]]
+name = "stat"
+path = "./src/stat.rs"
