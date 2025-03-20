@@ -27,3 +27,7 @@ path = "./src/ls.rs"
 [[bin]]
 name = "mkdir"
 path = "./src/mkdir.rs"
+
+[[bin]]
+name = "rmdir"
+path = "./src/rmdir.rs"
