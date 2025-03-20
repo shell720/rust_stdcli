@@ -2,7 +2,7 @@
 name = "futuuno"
 version = "0.1.0"
 edition = "2021"
-"default-run" = "main"
+"default-run" = "futuuno"
 
 [dependencies]
 clap = { version = "4.5.13", features = ["derive"] }
@@ -21,5 +21,9 @@ name = "head"
 path = "./src/head.rs"
 
 [[bin]]
-name = "main"
-path = "./src/main.rs"
+name = "ls"
+path = "./src/ls.rs"
+
+[[bin]]
+name = "mkdir"
+path = "./src/mkdir.rs"
