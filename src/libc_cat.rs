@@ -1,4 +1,6 @@
 // libcを使ったシステムコールでの操作
+// ！RustのRead, Writeはそのままでシステムコール呼び出し相当なので
+// libcで書く必要はない；；；
 
 use std::{env, os::raw::c_void};
 use std::ffi::c_int;
