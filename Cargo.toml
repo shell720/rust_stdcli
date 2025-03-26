@@ -47,3 +47,7 @@ path = "./src/rm.rs"
 [[bin]]
 name = "stat"
 path = "./src/stat.rs"
+
+[[bin]]
+name = "spawn"
+path = "./src/spawn.rs"
