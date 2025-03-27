@@ -5,6 +5,7 @@ edition = "2021"
 "default-run" = "futuuno"
 
 [dependencies]
+anyhow = "1.0.97"
 clap = { version = "4.5.13", features = ["derive"] }
 libc = "0.2.170"
 
@@ -51,3 +52,7 @@ path = "./src/stat.rs"
 [[bin]]
 name = "spawn"
 path = "./src/spawn.rs"
+
+[[bin]]
+name = "daytime"
+path = "./src/daytime.rs"
