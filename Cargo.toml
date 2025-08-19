@@ -6,8 +6,10 @@ edition = "2021"
 
 [dependencies]
 anyhow = "1.0.97"
+chrono = "0.4.40"
 clap = { version = "4.5.13", features = ["derive"] }
 libc = "0.2.170"
+nix = {version = "0.29.0", features = ["signal"]}
 
 [[bin]]
 name = "libc-cat"
@@ -56,3 +58,8 @@ path = "./src/spawn.rs"
 [[bin]]
 name = "daytime"
 path = "./src/daytime.rs"
+
+
+[[bin]]
+name = "server"
+path = "./src/server.rs"

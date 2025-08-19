@@ -28,8 +28,6 @@ fn open_connection(hostname: &str, service: &str) -> Result<BufReader<TcpStream>
         eprintln!("Invalid Hostname:Port");
         process::exit(1);
     };
-    
-
 
     let stream = TcpStream::connect(addr)?;
     Ok(BufReader::new(stream))
